@@ -1,0 +1,105 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e6e6e6;
+    font-family: "DM sans";
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4 minmax(400px, 400px));
+    grid-template-rows: repeat(3 minmax(400px, 400px));
+    row-gap: 40px;
+    column-gap: 40px;
+}
+
+.cards-grid #card0 {
+    grid-area: 1 / 1 / 4 / 1;
+    background: #eec5c5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.cards-grid #card0 h2 {
+    font-size: 4.3rem;
+}
+
+.cards-grid #card0 h2 i {
+    color: #9a4ef0;
+}
+
+.cards-grid #card0 a img {
+    margin-top: 30px;
+}
+
+.cards-grid #card1 {
+    grid-area: 4 / 1 / 4 / 1;
+    background: #f7b765;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 600px;
+    gap: 60px;
+
+}
+
+.cards-grid #card2 {
+    grid-area: 1 / 2 / 3 / 4;
+    background: #4e6bf0;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+}
+
+.cards-grid #card3 {
+    grid-area: 3 / 2 / 4 / 2;
+    background: #fff;
+
+}
+.cards-grid #card4 {
+    grid-area: 4 / 2 / 4 / 2;
+    background: #fff;
+
+}
+
+.cards-grid #card5 {
+    grid-area: 3 / 3 / 4 / 4;
+    background: #f7b765;
+
+}   
+
+.cards-grid #card6 {
+    grid-area: 1 / 4 / 4 / 4;
+    background: #b3a0d6;
+
+}
+
+.cards-grid #card7 {
+    grid-area: 4 / 3 / 4 / 5;
+    background: #4e6bf0;
+    display: flex;
+
+}
+
+.cards-grid .card {
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.h2-xl {
+    font-size: 4.3rem;
+    line-height: 4rem;
+}
+
+.h1-xxl {
+    font-size: 6.3rem;
+    line-height: 5.5rem;
+}
