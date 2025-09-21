@@ -17,8 +17,8 @@ body {
 .cards-grid {
     display: grid;
     justify-content: center;
-    grid-template-columns: repeat(5, minmax(600px, 600px));
-    grid-template-rows: repeat(6, minmax(400px, 600px));
+    grid-template-columns: repeat(4, minmax(600px, 600px));
+    grid-template-rows: repeat(3, minmax(400px, 600px));
 
 }
 
