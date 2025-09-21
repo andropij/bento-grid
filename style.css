@@ -210,3 +210,172 @@ body {
     object-fit: cover;
     object-position: 100% 50%;
 }
+
+@media (max-width: 1070px) {
+    .container {
+        padding: 5px;
+        justify-content: center;
+    }
+    .hover-img {
+        object-fit: fill;
+    }
+
+    .hover-img--comtainer {
+        height: 100%;
+        width: 108%;
+        overflow: visible;
+    }
+    .cards-grid {
+        display: grid;
+        grid-template-columns: minmax(570px, 570px);
+        grid-template-rows: 550px 350px 500px 800px 750px 550px 400px 700px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .cards-grid #card2 {
+        grid-area: 1/1/1/1;
+        width: 100%;
+        height: 90%;
+
+    }
+
+    .cards-grid #card3 {
+        grid-area: 2/1/2/1;
+        width: 100%;
+        height: 90%;
+        align-self: center;
+        text-align: left;
+        position: relative;
+    }
+
+    .cards-grid #card3 .hover-img--comtainer {
+        overflow: visible;
+        position:absolute;
+        top: 4px;
+        right: 0px;
+        transform: scale(0.8);
+    }
+
+
+
+    .cards-grid #card5 {
+        grid-area: 3/1/3/1;
+        width: 100%;
+        height: 90%;
+        position: relative;
+
+    }
+
+    .cards-grid #card5 .hover-img--comtainer {
+        height: 90%;
+        width: 100%;
+        overflow: hidden;
+        position: absolute;
+        top: 70px;
+        text-align: left;
+    } 
+
+    .cards-grid #card5 .h2-xl {
+        margin-bottom: 0;
+        text-align: left;
+
+    } 
+
+    .cards-grid #card6 {
+        grid-area: 4/1/4/1;
+        width: 100%;
+        height: 90%;
+        position: relative;
+    }
+
+    .cards-grid #card6 .hover-img--comtainer {
+        overflow: visible;
+        position:absolute;
+
+        top: -180px;
+        right: 82px;
+        transform: scale(0.67);
+    }
+
+    .cards-grid #card6 h2{
+        font-weight: 500;
+    }
+
+    .cards-grid #card6 p{
+        font-size: 35px;
+        font-weight: 510;
+    }
+
+    .cards-grid #card7 {
+        grid-area: 5/1/5/1;
+        width: 100%;
+        height: 90%;
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+    .cards-grid #card7 .h2-xl {
+        font-size: 3.9rem;
+        line-height: 3.3rem;
+        font-weight: 500;
+    }
+
+    .cards-grid #card4 {
+         grid-area: 6/1/6/1;
+         width: 100%;
+        height: 90%;
+        text-align: left;
+        
+    }
+
+    .cards-grid #card4 h3 {
+        font-size: 35px;
+        display: block;
+        margin-bottom: 60px;
+        font-weight: 500;
+    }   
+
+    .cards-grid #card0 {
+        grid-area: 7/1/7/1;
+        width: 100%;
+        height: 90%;
+        justify-content: start;
+        text-align: left;
+        
+    }
+
+    .cards-grid #card0 .h2-xl {
+        font-size: 3.1rem;
+        line-height: 2.5rem;
+    }
+
+    .cards-grid #card1 {
+        grid-area: 8/1/8/1;
+        width: 100%;
+        height: 90%;
+        text-align: left;
+        margin-top: 0;
+        
+    }
+
+    .cards-grid #card1 .h2-xl {
+        font-size: 2.8rem ;
+    }
+
+    .h2-xl {
+    font-size: 2.7rem;
+    line-height: 2.3rem;
+    }
+
+    .h1-xxl {
+    font-size: 4.9rem;
+    line-height: 4.1rem;
+    font-weight: 500;
+    }
+
+    h3 {
+        font-size: 1.6rem;
+    }
+}
